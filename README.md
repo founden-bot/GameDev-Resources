@@ -73,6 +73,7 @@ Assets
 
 ### 3D Assets
 
+* :free: [Almighty Indie 3D GLB Draco Kit](https://github.com/founden-bot/indie-3d-glb-draco-kit) - CC0 rigged GLB game characters, support-free 3D-print STLs, MIT Blender 4.x readiness add-on, and zero-upload browser GLB Draco compressor (almighty.you).
 * :free: [Blender 3D models](https://www.blender-models.com/) - 3D models, particle systems/effects 
 * :free: [Matcaps](https://github.com/nidorx/matcaps#matcaps) - A Huge library of matcap textures in PNG and ZMT, organized by color.  
 * :free: [Poly Pizza](https://poly.pizza) - Searchable library of low poly creative commons 3D models 
